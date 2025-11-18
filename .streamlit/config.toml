@@ -1,0 +1,9 @@
+[theme]
+# Màu nền chính của ứng dụng
+backgroundColor = "#F0F2F6"
+
+# Màu nền của các thành phần sidebar, container
+secondaryBackgroundColor = "#FFFFFF"
+
+# Màu chính cho các nút, thanh trượt
+primaryColor = "#FF4B4B"

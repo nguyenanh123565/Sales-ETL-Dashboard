@@ -1,0 +1,20 @@
+# 1. Các file/thư mục của Python (Môi trường ảo, cache)
+.venv/
+env/
+venv/
+__pycache__/
+*.pyc
+
+# 2. File dữ liệu thô (Rất quan trọng, file CSV thường lớn)
+OnlineRetail.csv 
+
+# 3. File cache và session của Streamlit
+.streamlit/cache/
+.streamlit/static/
+.streamlit/cookies/
+.streamlit/log.txt
+
+# 4. File SQL Server
+*.bak
+*.mdf
+*.ldf

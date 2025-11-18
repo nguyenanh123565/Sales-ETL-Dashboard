@@ -1,0 +1,19 @@
+/* 1. Thiết lập Màu Nền */
+/* Thay đổi màu nền chính của toàn bộ ứng dụng */
+body {
+    background-color: #F0F2F6; /* Màu xám nhạt/off-white */
+}
+
+/* Tùy chỉnh màu nền cho các thành phần khác */
+.stApp {
+    background-color: #F0F2F6;
+}
+
+/* 2. Hiệu ứng động cho bảng (khi di chuột qua hàng) */
+/* Áp dụng cho bảng dataframe mặc định của Streamlit */
+.stDataFrame table tbody tr:hover {
+    background-color: #ffe0b2 !important; /* Màu cam nhạt khi hover */
+    color: #000000 !important;
+    transition: background-color 0.3s ease; /* Hiệu ứng chuyển động mượt mà */
+    cursor: pointer;
+}
